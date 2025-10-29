@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ModHub — Discover Amazing Mods</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- top app bar -->
+  <div class="topbar">
+    <button class="topbar-left" aria-label="close">✕</button>
+    <div class="topbar-title">Scorpion Modz</div>
+    <div class="topbar-right" aria-hidden="true">⋮</div>
+  </div>
+
+  <!-- Particle background -->
+  <canvas id="particleCanvas" class="particles-canvas"></canvas>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand">
+        <div class="brand-icon">📦</div>
+        <div class="brand-text">
+          <div class="brand-name">ModHub</div>
+        </div>
+      </div>
+
+      <h1 class="hero-title">Discover Amazing Mods</h1>
+      <p class="hero-sub">Browse and download community-created modifications</p>
+
+      <!-- Frosted search area -->
+      <div class="search-card">
+        <div class="search-card-inner">
+          <div class="search-field">
+            <svg class="icon-search" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+              <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <input id="searchInput" placeholder="Search mods..." inputmode="search" />
+          </div>
+
+          <select id="categorySelect" class="category-select" aria-label="Category">
+            <option value="all">All Categories</option>
+            <option value="fps">FPS</option>
+            <option value="tools">Tools</option>
+            <option value="misc">Music</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main content: file list -->
+  <main class="content">
+    <section id="fileContainer" class="file-list" aria-live="polite">
+      <!-- Cards injected by script.js -->
+    </section>
+  </main>
+
+  <script src="particles.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
